@@ -7,6 +7,12 @@ public class NewMonoBehaviourScript : MonoBehaviour
     void Update()
     {
         transform.position += Vector3.left * (pillarSpeed * Time.deltaTime);
+        if (transform.position.x < -10f)
+        {
+            Destroy(gameObject);
+        }
+        
+        
     }
     
     

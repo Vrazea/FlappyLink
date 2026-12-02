@@ -10,7 +10,7 @@ public class PillarSpawnScript : MonoBehaviour
     
     private void SpawnPillar()
     {
-        var position = new Vector3(transform.position.x,Random.Range(0,5.0f),0);
+        var position = new Vector3(transform.position.x,Random.Range(0,3.0f),0);
         GameObject newPillar = Instantiate(spawnPillars, position, Quaternion.identity);
     }
 
