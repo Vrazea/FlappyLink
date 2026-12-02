@@ -13,8 +13,6 @@ public class FlyingScript : MonoBehaviour
         rb = GetComponent<Rigidbody2D>();
     }
     
-    
-    
     void Update()
     {
         isJumppressed = Input.GetKey(KeyCode.Space);

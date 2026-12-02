@@ -1,6 +1,7 @@
 using System;
 using UnityEngine;
 using Object = UnityEngine.Object;
+using Random = UnityEngine.Random;
 
 public class PillarSpawnScript : MonoBehaviour
 {
@@ -9,10 +10,8 @@ public class PillarSpawnScript : MonoBehaviour
     
     private void SpawnPillar()
     {
-        GameObject newPillar = Instantiate(spawnPillars, transform.position, Quaternion.identity);
-       
-        
-        
+        var position = new Vector3(transform.position.x,Random.Range(0,5.0f),0);
+        GameObject newPillar = Instantiate(spawnPillars, position, Quaternion.identity);
     }
 
     
