@@ -9,7 +9,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 7267073072479021122}
-  - component: {fileID: 8471753610241942792}
+  - component: {fileID: -5787182127287471084}
   m_Layer: 0
   m_Name: Pillars
   m_TagString: Untagged
@@ -35,7 +35,7 @@ Transform:
   - {fileID: 2502404945312835078}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &8471753610241942792
+--- !u!114 &-5787182127287471084
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -47,7 +47,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6c4776cbedf416a4892585100d0b80c6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NewMonoBehaviourScript
-  Speed: 2
+  pillarSpeed: 2
 --- !u!1 &4628737053226244782
 GameObject:
   m_ObjectHideFlags: 0
