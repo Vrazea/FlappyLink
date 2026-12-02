@@ -134,7 +134,7 @@ GameObject:
   - component: {fileID: 198952878}
   m_Layer: 0
   m_Name: Link
-  m_TagString: Untagged
+  m_TagString: Player
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -1057,7 +1057,7 @@ GameObject:
   - component: {fileID: 851729607}
   m_Layer: 5
   m_Name: Score
-  m_TagString: Untagged
+  m_TagString: GainScore
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -1207,8 +1207,8 @@ Transform:
   m_GameObject: {fileID: 975765437}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -960, y: -540, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalPosition: {x: -782.8, y: -430.97, z: 0}
+  m_LocalScale: {x: 1, y: 0.9125, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 482552694}
@@ -1454,7 +1454,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PillarSpawnScript
   spawnPillars: {fileID: 2744458840349671594, guid: 2a50ceb7e685b46d7b080f24668db615, type: 3}
-  spawnCooldown: 2
+  spawnCooldown: 4
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
