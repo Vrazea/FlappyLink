@@ -1,3 +1,5 @@
+using System;
+using Unity.VisualScripting;
 using UnityEngine;
 
 public class FlyingScript : MonoBehaviour
@@ -11,6 +13,8 @@ public class FlyingScript : MonoBehaviour
     void Start()
     {
         rb = GetComponent<Rigidbody2D>();
+        gameOverUI.SetActive(false);
+        Time.timeScale = 1.0f;
     }
     
     void Update()
@@ -25,12 +29,14 @@ public class FlyingScript : MonoBehaviour
             rb.linearVelocity = new Vector2(0f, Speed);
         }
     }
-    
-    
-    
-    
-    
-    
-    
-    
+    [SerializeField] private GameObject gameOverUI;
+    private void OnCollisionEnter2D(Collision2D other)
+    {
+        EndGame();
+    }
+    public void EndGame()
+    {
+        gameOverUI.SetActive(true);
+        Time.timeScale = 0.0f;
+    }
 }
