@@ -196,10 +196,10 @@ GameObject:
   m_Component:
   - component: {fileID: 6258077861964926045}
   - component: {fileID: 7279130052667627240}
-  - component: {fileID: 3486241120921976795}
+  - component: {fileID: 2834941302225734178}
   m_Layer: 0
   m_Name: GainScoreTrigger
-  m_TagString: Untagged
+  m_TagString: GainScore
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -213,8 +213,8 @@ Transform:
   m_GameObject: {fileID: 7414276281052195186}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalPosition: {x: 0.013906, y: 0.0021189, z: 0}
+  m_LocalScale: {x: 0.5125, y: 1.0125, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 7267073072479021122}
@@ -265,7 +265,7 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1.2852473, y: 2.732756}
   m_EdgeRadius: 0
---- !u!114 &3486241120921976795
+--- !u!114 &2834941302225734178
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -274,9 +274,10 @@ MonoBehaviour:
   m_GameObject: {fileID: 7414276281052195186}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: b7f933a4541b4ad429805bcf38c71a81, type: 3}
+  m_Script: {fileID: 11500000, guid: 22f03352b4327ba479d15725e083a5d2, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::ScoreScript
+  m_EditorClassIdentifier: Assembly-CSharp::TriggerZone
+  pointsToAdd: 1
 --- !u!1 &7583593795648561379
 GameObject:
   m_ObjectHideFlags: 0
